@@ -6,4 +6,4 @@ pytest==9.2.0
 pytest-asyncio==1.5.0
 pip-audit==2.10.1
 ruff==0.17.6
-semgrep==1.187.0
+semgrep==1.188.0
